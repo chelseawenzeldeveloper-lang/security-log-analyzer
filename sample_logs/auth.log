@@ -1,0 +1,4 @@
+Jan 10 10:01:01 server sshd[111]: Failed password for invalid user admin from 192.168.1.50 port 5555 ssh2
+Jan 10 10:01:05 server sshd[112]: Failed password for invalid user admin from 192.168.1.50 port 5556 ssh2
+Jan 10 10:01:09 server sshd[113]: Failed password for invalid user admin from 192.168.1.50 port 5557 ssh2
+Jan 10 10:02:12 server sshd[114]: Accepted password for admin from 192.168.1.50 port 5558 ssh2
